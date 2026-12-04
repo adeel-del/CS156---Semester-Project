@@ -14,8 +14,6 @@ The problem has two halves:
 | File | What it is |
 |:---|:---|
 | `ML Pipeline 2 - Adeel.ipynb` | The full notebook, with all outputs and figures saved. Start here. |
-| `requirements.txt` | The Python packages the notebook uses |
-| `figures/pipeline_diagram.png` | A diagram of the whole pipeline |
 
 The notebook opens with an abstract, a visual guide that links to every figure, and a table of contents. It has five parts: data, decoder models, OCR models, the end-to-end pipeline on real journal pages, and extensions.
 
