@@ -23,3 +23,10 @@ My chat, my journal pages, my handwriting data, the garden's sentences and lette
 - **Reading Garden:** see `reading-garden/DEPLOY.md`. To try it without my data, `reading-garden/tools/make_demo_assets.py` makes stand-in assets from a printed font and made-up sentences.
 
 Training on a GPU isn't exactly reproducible, so a rerun gives slightly different numbers (Section 47.8 says which conclusions that affects).
+
+
+<img width="1118" height="877" alt="image" src="https://github.com/user-attachments/assets/c12d5540-1584-4605-ab41-756571e5ae55" />
+
+
+<img width="1260" height="786" alt="image" src="https://github.com/user-attachments/assets/7fd5af67-46fd-481a-860c-0d3163d16f79" />
+
